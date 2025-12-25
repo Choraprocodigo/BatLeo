@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BatLeo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img 
+  src="img/Bat_sinalTeste.png" 
+  alt="Bat-sinal"
+  id="batSinal"
+  style="cursor: pointer;"
+>
+
+<audio id="batAudio" src="img/Caio Henrique - Batman Aldio.m4a"></audio>
+
+ <script src="Batmusica.js"></script>
+
+    <img src="img/Batfamilia.png" alt="Batfamília">
+
+    <!-- CARROSSEL BATFAMÍLIA -->
+    <div class="carousel" data-carousel>
+        <div class="slides">
+            <img src="img/Batman.jpg">
+            <img src="img/Batgirl.jpg">
+            <img src="img/Capuzvermelho.jpg">
+            <img src="img/AsaNoturna.jpg">
+            <img src="img/Robin.jpg">
+            <img src="img/Alfred.jpg">
+        </div>
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+    </div>
+
+    <!-- BOTÕES BATFAMÍLIA -->
+    <div id="botoes">
+        <button id="bt" onclick="traduzir('bt')">Batman</button>
+        <button id="bg" onclick="traduzir('bg')">Batgirl</button>
+        <button id="cv" onclick="traduzir('cv')">Capuz Vermelho</button>
+        <button id="an" onclick="traduzir('an')">Asa Noturna</button>
+        <button id="rb" onclick="traduzir('rb')">Robin</button>
+        <button id="af" onclick="traduzir('af')">Alfred</button>
+    </div>
+
+    <div id="conteudo"></div>
+
+    <img src="img/Viloes.png" alt="Vilões">
+    <script src="Violoeseherois.js"></script>
+
+    <!-- CARROSSEL VILÕES -->
+    <div class="carousel" data-carousel>
+        <div class="slides">
+            <img src="img/Arlequina.jpg">
+            <img src="img/Bane.jpg">
+            <img src="img/CaraDeBarro.jpg">
+            <img src="img/Coringa.jpg">
+            <img src="img/Charada.jpg">
+            <img src="img/Crocodilo.jpg">
+            <img src="img/CaveiraNegra.jpg">
+            <img src="img/DuasCaras.jpg">
+            <img src="img/Espantalho.jpg">
+            <img src="img/HeraVenenosa.jpg">
+            <img src="img/Mulhergato.jpg">
+            <img src="img/Pistoleiro.jpg">
+            <img src="img/Pinguin.jpg">
+            <img src="img/ra's al ghul.jpg">
+        </div>
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+    </div>
+
+    <!-- BOTÕES VILÕES -->
+    <div id="botoesV">
+        <button id="aq" onclick="traduzir('aq')">Arlequina</button>
+        <button id="bn" onclick="traduzir('bn')">Bane</button>
+        <button id="cb" onclick="traduzir('cb')">CaraDeBarro</button>
+        <button id="cg" onclick="traduzir('cg')">Coringa</button>
+        <button id="ch" onclick="traduzir('ch')">Charada</button>
+        <button id="cr" onclick="traduzir('cr')">Crocodilo</button>
+        <button id="cn" onclick="traduzir('cn')">CaveiraNegra</button>
+        <button id="dc" onclick="traduzir('dc')">DuasCaras</button>
+        <button id="ep" onclick="traduzir('ep')">Espantalho</button>
+        <button id="hv" onclick="traduzir('hv')">HeraVenenosa</button>
+        <button id="mg" onclick="traduzir('mg')">Mulhergato</button>
+        <button id="pt" onclick="traduzir('pt')">Pistoleiro</button>
+        <button id="pn" onclick="traduzir('pn')">Pinguin</button>
+        <button id="rs" onclick="traduzir('rs')">Ra's al Ghul</button>
+    </div>
+
+    <div id="conteudoV"></div>
+    <script src="Violoeseherois.js"></script>
+    
+
+    <img src="img/Batmoveis.png" alt="Batmóveis">
+
+    <!-- CARROSSEL BATMÓVEIS -->
+    <div class="carousel" data-carousel>
+        <div class="slides">
+            <img src="img/Batmovel1.png">
+            <img src="img/Batmovel2.png">
+            <img src="img/Batmovel3.png">
+            <img src="img/Batmovel4.jpg">
+            <img src="img/Batmovel5.png">
+            <img src="img/BatNave.png">
+            <img src="img/Batmoto.png">
+            <img src="img/BatSubimarino.png">
+        </div>
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+    </div>
+
+    <!-- SCRIPTS UNIFICADOS -->
+    <script src="Batscript.js"></script>
+<img src="img/Gadgets.png">
+    <div class="carousel" data-carousel>
+    <div class="slides">
+        <img src="img/Batarang.png">
+        <img src="img/Battaser.png">
+        <img src="img/Batgancho.png">
+        <img src="img/Batsmolker.png">
+        <img src="img/Luvas.png">
+        <img src="img/Capacete.png">
+    </div>
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+</div>
+<!-- SCRIPTS UNIFICADOS -->
+<script src="Batscript.js"></script>
+
+<div id="botoesG">
+     <button id="gt" onclick="traduzir('gt')">Gadgets</button>
+    <button id="ba" onclick="traduzir('ba')">Batarangues</button>
+    <button id="bt" onclick="traduzir('bt')">Battaser</button>
+    <button id="bc" onclick="traduzir('bc')">Batgancho</button>
+    <button id="bs" onclick="traduzir('bs')">Batsmolker</button>
+    <button id="lv" onclick="traduzir('lv')">Luvas</button>
+    <button id="cp" onclick="traduzir('cp')">Capacete</button>
+</div>
+<div id="conteudoG"></div>
+<script src="Violoeseherois.js"></script>
+    
+</body>
+</html>
